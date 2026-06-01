@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="TenPay">
+    <rect width="512" height="512" rx="112" fill="#020617"/>
+    <rect x="86" y="86" width="340" height="340" rx="96" fill="#fbbf24"/>
+    <path d="M158 154h196v62h-66v152h-64V216h-66z" fill="#020617"/>
+</svg>
